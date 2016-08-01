@@ -2,4 +2,4 @@ Welcome to the AlzheimersNWAPW wiki!
 
 A potential solution to the storing issue:
 
-http://stackoverflow.com/questions/7361627/how-can-write-code-to-make-sharedpreferences-for-array-in-android/7361989#7361989
+http://stackoverflow.com/questions/3876680/is-it-possible-to-add-an-array-or-object-to-sharedpreferences-on-android
